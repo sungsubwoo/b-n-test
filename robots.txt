@@ -1,0 +1,15 @@
+User-agent: *
+Disallow: /
+
+# Optional: explicitly block common bots (redundant but clear)
+User-agent: Googlebot
+Disallow: /
+
+User-agent: Bingbot
+Disallow: /
+
+User-agent: Twitterbot
+Disallow: /
+
+User-agent: facebookexternalhit
+Disallow: /
